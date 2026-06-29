@@ -1,17 +1,12 @@
-<h1 align="center">👋 Hi, I'm JoWoong</h1>
-
-<p align="center">
-  Computer Science major and aspiring developer<br>
-  Interested in <b>Web Backend Development</b> and <b>Machine Learning Algorithms</b>
-</p>
+<h1 align="center"> Jo Woong</h1>
 
 ---
 
-## 🚀 About Me
-- 🎓 Major in **Computer Science**
-- 💻 Passionate about **backend engineering**, **system design**, and **ML algorithms**
-- 📚 Expanding academic knowledge into real-world development through various personal and team projects
-- 🌱 Always learning and improving through hands-on experience and collaboration
+## About Me
+- Major in **Computer Science**
+- Passionate about **web full stack**
+- Expanding academic knowledge into real-world development through various personal and team projects
+- Always learning and improving through hands-on experience and collaboration
 
 ---
 
@@ -48,31 +43,31 @@
 
 ---
 
-## 📌 Projects
+## Projects
 
-### 📱 **OpenBook**
+### **OpenBook**
 Mobile library management system  
 **Tech:** Java, PHP, Android Studio
 
 ---
 
-### 🌐 **swproject**
+### **swproject**
 Gyeongsan City tourism web service backend  
 **Tech:** Spring Boot, Thymeleaf, HTML, CSS
 
 ---
 
-### 🎮 **game-s-cord**
+### **game-s-cord**
 Web-based game mate matching system  
 **Tech:** Spring Boot, Java, API development with React team collaboration
 
 ---
 
-## 📫 Contact
-📧 Email: **whdnd5725@gmail.com**
+## Contact
+Email: **whdnd5725@gmail.com**
 
 ---
 
 <p align="center">
-  ✨ I strive to grow steadily as a developer through continuous learning and real-world experience. ✨
+  I strive to grow steadily as a developer through continuous learning and real-world experience. ✨
 </p>
