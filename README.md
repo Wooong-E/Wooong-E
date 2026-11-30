@@ -13,6 +13,7 @@
 | [MBSystem](https://github.com/Wooong-E/MBSystem) | 웨어러블과 실내 위치 관제를 결합한 미아 방지 팀 프로젝트. 연결한 저장소에는 관제 프론트엔드가 있습니다. |
 | [경산 관광 웹 서비스](https://github.com/Wooong-E/swproject) | 관광지 조회와 여행 코스 계획을 지원하는 팀 웹 프로젝트입니다. |
 | [OpenBook](https://github.com/Wooong-E/OpenBook) | 도서 조회와 대출 현황을 확인하는 Android 프로젝트입니다. |
+| [익일 전력수요 대시보드](https://github.com/Wooong-E/kpx-power-demand-forecast) | 개인 프로젝트. FastAPI가 반환하는 예시 수요 데이터를 React 차트로 표시하는 프로토타입입니다. |
 
 ## 경험과 기술
 
